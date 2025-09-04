@@ -1,4 +1,4 @@
-package com.IDFLab.ui.pages;
+package com.idflab.ui.pages;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -39,6 +39,8 @@ public class LoginPage extends BasePage{
     }
 
     public void clickLoginButton() {
+        JavascriptExecutor executor = (JavascriptExecutor) webDriver;
+        executor.executeScript("arguments[0].scrollIntoView();", loginButton);
         logger.info("Clicking 'Login' button");
         loginButton.click();
     }

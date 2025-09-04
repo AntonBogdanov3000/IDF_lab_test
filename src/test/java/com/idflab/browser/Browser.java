@@ -1,4 +1,4 @@
-package com.IDFLab.browser;
+package com.idflab.browser;
 
 import config.ConfigurationManager;
 import io.github.bonigarcia.wdm.WebDriverManager;

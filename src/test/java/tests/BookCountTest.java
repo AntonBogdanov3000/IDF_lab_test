@@ -1,6 +1,6 @@
 package tests;
 
-import com.IDFLab.api.ApiUtils;
+import com.idflab.api.ApiUtils;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.junit.jupiter.api.*;
@@ -18,7 +18,7 @@ public class BookCountTest extends BaseTest {
     @DisplayName("Check lists titles of books for equal from api and ui")
     public void testCheckBookCount() {
         loginPage.clickBookStoreTab();
-        Assertions.assertEquals(booksPage.getBookTitlesFromPage(), ApiUtils.getBooksTitles());
+        Assertions.assertEquals(booksPage.getBookTitlesFromPage(), ApiUtils.apiGetBooksTitles());
     }
 
 }

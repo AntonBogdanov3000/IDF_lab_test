@@ -1,5 +1,6 @@
 package tests;
 
+import com.idflab.api.ApiUtils;
 import config.ConfigurationManager;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -8,6 +9,11 @@ import org.junit.jupiter.api.*;
 public class LoginTest extends BaseTest{
 
     private final static Logger logger = LogManager.getLogger();
+
+    @BeforeAll
+    public void befall() {
+        ApiUtils.apiUserCreate();
+    }
 
     @BeforeEach
     public void setUp(TestInfo testInfo) {

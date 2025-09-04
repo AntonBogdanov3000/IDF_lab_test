@@ -1,4 +1,4 @@
-package com.IDFLab.ui.pages;
+package com.idflab.ui.pages;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
@@ -23,6 +23,7 @@ public class UserPage extends BasePage{
     WebElement logoutButton;
 
     public boolean isLogged() {
+        logger.info("Check user is logged");
         List<Boolean> locatorsVisible = new ArrayList<>();
         locatorsVisible.add(usernameLabel.isDisplayed());
         locatorsVisible.add(logoutButton.isDisplayed());

@@ -1,4 +1,4 @@
-package com.IDFLab.ui.pages;
+package com.idflab.ui.pages;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.PageFactory;

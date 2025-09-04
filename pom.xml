@@ -19,6 +19,7 @@
     <selenium.version>4.10.0</selenium.version>
     <aeonbits.version>1.0.12</aeonbits.version>
     <junit.version>5.10.0</junit.version>
+    <json.version>20250517</json.version>
     <restassured.version>5.5.5</restassured.version>
   </properties>
 
@@ -28,6 +29,11 @@
       <artifactId>junit-jupiter</artifactId>
       <version>${junit.version}</version>
       <scope>test</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.json</groupId>
+      <artifactId>json</artifactId>
+      <version>${json.version}</version>
     </dependency>
     <dependency>
       <groupId>io.github.bonigarcia</groupId>
