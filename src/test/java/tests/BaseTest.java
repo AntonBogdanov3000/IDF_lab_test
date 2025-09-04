@@ -1,9 +1,9 @@
 package tests;
 
 import com.IDFLab.browser.Browser;
-import com.IDFLab.ui.Pages.BooksPage;
-import com.IDFLab.ui.Pages.LoginPage;
-import com.IDFLab.ui.Pages.UserPage;
+import com.IDFLab.ui.pages.BooksPage;
+import com.IDFLab.ui.pages.LoginPage;
+import com.IDFLab.ui.pages.UserPage;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.junit.jupiter.api.AfterAll;

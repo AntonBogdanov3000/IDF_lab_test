@@ -1,4 +1,4 @@
-package com.IDFLab.ui.Pages;
+package com.IDFLab.ui.pages;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
